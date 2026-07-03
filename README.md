@@ -3,7 +3,7 @@ Privacy Policy for Automotive Media Relay
 
 # Privacy Policy — Automotive Media Relay
 
-**Effective date:** June 13, 2026
+**Effective date:** July 3, 2026
 **Contact:** yokujinzed@gmail.com
 
 Automotive Media Relay ("the app") is built to do one thing: display and control
@@ -12,8 +12,8 @@ the app can access and what happens to that information.
 
 ## The short version
 
-The app collects nothing, stores nothing beyond your current session, and
-transmits nothing. It has no internet access at all.
+The app collects nothing and transmits nothing — it has no internet access at all. 
+The only things stored on your device are your unlock/trial status and an optional diagnostic log.
 
 ## Notification access and media sessions
 
@@ -45,6 +45,12 @@ The app does not collect personal information from anyone, including children.
 If the app's behavior ever changes in a way that affects this policy, the policy
 will be updated here and the effective date revised before that version of the
 app is released.
+
+## Purchases
+
+The app offers an optional one-time in-app purchase, processed entirely by Google Play. 
+Payment information is handled by Google under Google's own privacy policy — this app never sees or stores your payment details. 
+The app keeps only a local on-device record of unlock and trial status.
 
 ## Contact
 
